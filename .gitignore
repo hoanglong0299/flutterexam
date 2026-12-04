@@ -1,0 +1,22 @@
+# Java / Maven
+backend/target/
+*.class
+*.log
+
+# Flutter / Dart
+app/.dart_tool/
+app/build/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Helper scripts (khong can day len)
+1-install-maven.bat
+2-run-backend.bat
+3-run-app.bat
+setup-maven.ps1
